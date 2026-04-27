@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050505;
+  --color-foreground: #e5e7eb;
+  --color-primary: #00f2ff;
+  --color-primary-foreground: #000000;
+  --color-neon-blue: #00f2ff;
+  --color-neon-purple: #c084fc;
+  --color-neon-green: #4ade80;
+  --color-neon-pink: #f472b6;
+  --color-neon-yellow: #facc15;
+  
+  --color-card: rgba(26, 26, 26, 0.8);
+  --color-card-border: rgba(0, 242, 255, 0.2);
+  
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+.glass {
+  background: rgba(26, 26, 26, 0.8);
+  backdrop-filter: blur(8px);
+}
+
+.neon-border {
+  border: 1px solid rgba(0, 242, 255, 0.2);
+  box-shadow: 0 0 15px rgba(0, 242, 255, 0.05);
+}
+
+.neon-text {
+  text-shadow: 0 0 8px rgba(0, 242, 255, 0.6);
+}
+
+.neon-glow-blue {
+  box-shadow: 0 0 10px rgba(0, 242, 255, 0.5), 0 0 20px rgba(0, 242, 255, 0.3);
+}
+
+.neon-glow-purple {
+  box-shadow: 0 0 10px rgba(192, 132, 252, 0.5), 0 0 20px rgba(192, 132, 252, 0.3);
+}
+
+.neon-text-blue {
+  text-shadow: 0 0 5px rgba(0, 242, 255, 0.5), 0 0 10px rgba(0, 242, 255, 0.5);
+}
+
+.neon-text-pink {
+  text-shadow: 0 0 5px rgba(244, 114, 182, 0.5), 0 0 10px rgba(244, 114, 182, 0.5);
+}
